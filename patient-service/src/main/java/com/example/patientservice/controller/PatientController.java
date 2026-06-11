@@ -27,7 +27,6 @@ public class PatientController {
     public ResponseEntity<List<PatientResponseDto>> findAll(){
         List<PatientResponseDto> allPatients = patientService.getAllPatients();
         return ResponseEntity.ok().body(allPatients);
-
     }
     @PostMapping("/addPatients")
    public ResponseEntity<PatientResponseDto> createPatient(@Valid @RequestBody PatientRequestDto patientRequestDto){
