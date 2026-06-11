@@ -23,6 +23,7 @@ public interface PatientMapper {
     }
     public static Patient toModel(PatientRequestDto patientRequestDto){
 
+
         Patient patient = new Patient();
         patient.setName(patientRequestDto.getName());
         patient.setEmail(patientRequestDto.getEmail());
